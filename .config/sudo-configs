@@ -25,3 +25,6 @@ state = "/run/containerd"
 {
 	"data-root": "/glyo/Linux/.docker"
 }
+
+# UUID=C22E301F2E300EC3 LABEL=WORKSPACE
+/dev/nvme0n1p5      	/glyo     	ntfs3      	uid=1000,gid=982,umask=022	0 0
